@@ -1,0 +1,184 @@
+Order ID,Order Date,Customer ID,SKU,Qty,Unit Price,Discount %,Status,Contact Email,Note
+ORD-1001,02/12/2026,C037,SKU-100,3,12.50,10,shipped,niloofar.rahimi37@example.com,
+ORD-1002,03/12/2026,C031,SKU-500,1,31.00,,Shipped,zahra.ebrahimi31@example.com,
+ORD-1003,2026-12-11,C020,SKU-400,3,189.00,,PAID ,maryam.rostami20@example.com,
+ORD-1004,2026-12-10,C022 ,SKU-100,2,12.50,15,Paid,sara.rahimi22@example.com,
+ORD-1005,2026-12-14,C005,SKU-100,1,12.50,5,paid,reza.ahmadi5@example.com,
+ORD-1006,2026-12-08,C037,SKU-500,-2,31.00,,cancelled,niloofar.rahimi37@example.com,deliver after 5pm
+ORD-1007,07/12/2026,C023,SKU-400,2,189.00,15,cancelled,zahra.moradi23@example.com,deliver after 5pm
+ORD-1008,2026-12-04,C022,SKU-100,1,12.50,,Paid,sara.rahimi22@example.com,
+ORD-1009,2026-12-13,C005 ,SKU-400,5,189.00,10,cancelled,reza.ahmadi5@example.com,
+ORD-1010,2026-12-07,C016,SKU-200,2,49.00,,shipped,reza.karimi16@example.com,
+ORD-1011,2026-12-13,C025,SKU-300,5,23.90,15,shipped,zahra.rostami25@example.com,TEST ORDER
+ORD-1012,2026-12-05,C010,SKU-200,1,49.00,15,paid,zahra.karimi10@example.com,
+ORD-1013,2026-12-09,C038,SKU-400,5,N/A,,Shipped,maryam.ahmadi38@example.com,
+ORD-1014,2026-12-11,C039,SKU-100,5,12.50,10,Paid,amir.ahmadi39@example.com,
+ORD-1015,2026-12-07,C040,SKU-100,3,12.50,,Shipped,niloofar.rahimi40@example.com,  gift wrap  
+ORD-1016,2026-12-07,C016,SKU-300,1,23.90,,pending,,
+ORD-1017,2026-12-04,C005,SKU-500,2,31.00,,PAID ,reza.ahmadi5@example.com,  gift wrap  
+ORD-1018,08/12/2026,C019,SKU-200,5,49.00,15,Shipped,ali.hosseini19@example.com,
+ORD-1019,05/12/2026,C007,SKU-200,1,49.00,,paid,omid.moradi7@example.com,  gift wrap  
+ORD-1020,2026-12-11,C014,SKU-600,5,38.50,,PAID ,omid.rahimi14@example.com,deliver after 5pm
+ORD-1021,2026-13-45,C018,SKU-100,1,12.50,,cancelled,hossein.rahimi18@example.com,deliver after 5pm
+ORD-1022,02/12/2026,C036,SKU-100,1,12.50,,pending,leila.hosseini36@example.com,
+ORD-1023,01/12/2026,C028,SKU-200,1,49.00,,PAID ,hossein.rahimi28@example.com,
+ORD-1024,2026-12-02,C016,SKU-600,1,38.50,10,cancelled,reza.karimi16@example.com,
+ORD-1025,07/12/2026,C011,SKU-200,1,49.00,5,Paid,omid.moradi11@example.com,
+ORD-1026,2026-12-13,C018 ,SKU-200,3,49.00,5,paid,hossein.rahimi18@example.com,TEST ORDER
+ORD-1027,2026-12-14,C023 ,SKU-300,5,23.90,,cancelled,zahra.moradi23@example.com,
+ORD-1028,2026-12-06,C005,SKU-300,3,23.90,10,Shipped,reza.ahmadi5@example.com,
+ORD-1029,2026-12-03,C008,SKU-300,2,23.90,,PAID ,zahra.jafari8@example.com,  gift wrap  
+ORD-1030,09/12/2026,C028,SKU-500,1,31.00,,shipped,hossein.rahimi28@example.com,
+ORD-1031,11/12/2026,C034,SKU-500,3,31.00,5,pending,ali.moradi34@example.com,  gift wrap  
+ORD-1032,11/12/2026,C040,SKU-300,5,23.90,,paid,niloofar.rahimi40@example.com,  gift wrap  
+ORD-1033,2026-12-05,C026,SKU-600,2,38.50,5,Paid,maryam.rahimi26@example.com,
+ORD-1034,05/12/2026,C040,SKU-500,2,31.00,,Shipped,reza.at.example.com,  gift wrap  
+ORD-1035,2026-12-08,C030,SKU-400,3,189.00,15,Paid,maryam.ebrahimi30@example.com,
+ORD-1036,2026-12-11,C019,SKU-500,3,31.00,,Shipped,ali.hosseini19@example.com,
+ORD-1037,01/12/2026,C013,SKU-200,1,49.00,,Paid,leila.moradi13@example.com,
+ORD-1038,2026-12-07,C025 ,SKU-400,1,189.00,,Paid,zahra.rostami25@example.com,
+ORD-1039,2026-12-09,C012,SKU-600,2,38.50,,paid,leila.karimi12@example.com,TEST ORDER
+ORD-1040,10/12/2026,C034,SKU-500,1,31.00,15,cancelled,ali.moradi34@example.com,deliver after 5pm
+ORD-1041,2026-12-03,C036,SKU-400,3,189.00,,cancelled,leila.hosseini36@example.com,
+ORD-1042,2026-12-11,C999,SKU-400,1,189.00,,PAID ,ali.moradi34@example.com,  gift wrap  
+ORD-1043,2026-12-03,C035,SKU-100,1,12.50,,Paid,amir.ahmadi35@example.com,deliver after 5pm
+ORD-1044,2026-12-08,C022,SKU-500,2,31.00,10,paid,sara.rahimi22@example.com,
+ORD-1045,2026-12-08,C037,SKU-400,1,189.00,5,PAID ,niloofar.rahimi37@example.com,
+ORD-1046,2026-12-05,C032,SKU-200,2,49.00,15,shipped,leila.moradi32@example.com,
+ORD-1047,10/12/2026,C030,SKU-200,2,49.00,15,paid,,deliver after 5pm
+ORD-1048,2026-12-03,C009,SKU-400,1,189.00,,PAID ,reza.jafari9@example.com,deliver after 5pm
+ORD-1049,2026-12-05,C018,SKU-400,5,189.00,,paid,hossein.rahimi18@example.com,  gift wrap  
+ORD-1050,2026-12-02,C015 ,SKU-600,5,38.50,,pending,sara.rahimi15@example.com,
+ORD-1051,2026-12-04,C040,SKU-200,۳,49.00,,shipped,niloofar.rahimi40@example.com,
+ORD-1052,10/12/2026,C024,SKU-200,2,49.00,,pending,omid.jafari24@example.com,
+ORD-1053,05/12/2026,C038,SKU-100,2,12.50,15,pending,maryam.ahmadi38@example.com,
+ORD-1054,2026-12-13,C007,SKU-600,1,38.50,10,cancelled,omid.moradi7@example.com,  gift wrap  
+ORD-1055,2026-12-11,C035,SKU-400,1,189.00,5,paid,amir.ahmadi35@example.com,
+ORD-1056,11/12/2026,C028,SKU-300,5,23.90,15,shipped,hossein.rahimi28@example.com,
+ORD-1057,2026-12-13,C040,SKU-500,2,31.00,,shipped,niloofar.rahimi40@example.com,
+ORD-1058,2026-12-08,C006,SKU-300,1,23.90,5,cancelled,leila.ebrahimi6@example.com,TEST ORDER
+ORD-1059,08/12/2026,C021,SKU-200,1,49.00,10,PAID ,leila.rahimi21@example.com,
+ORD-1060,2026-12-09,C036,SKU-100,1,12.50,10,paid,leila.hosseini36@example.com,TEST ORDER
+ORD-1061,2026-12-13,C032,SKU-400,1,"1,250.00",,paid,leila.moradi32@example.com,  gift wrap  
+ORD-1062,09/12/2026,C031,SKU-500,1,31.00,,shipped,zahra.ebrahimi31@example.com,
+ORD-1063,2026-12-04,C020,SKU-300,1,23.90,10,pending,maryam.rostami20@example.com,
+ORD-1064,12/12/2026,C013,SKU-200,2,49.00,10,PAID ,leila.moradi13@example.com,
+ORD-1065,2026-12-04,C013,SKU-300,1,23.90,,Paid,leila.moradi13@example.com,
+ORD-1066,12/12/2026,C036,SKU-300,1,23.90,,pending,leila.hosseini36@example.com,TEST ORDER
+ORD-1067,2026-12-06,C031,SKU-400,1,189.00,,paid,zahra.ebrahimi31@example.com,deliver after 5pm
+ORD-1068,2026-12-10,C032,SKU-100,3,12.50,10,pending,leila.moradi32@example.com,
+ORD-1069,2026-12-09,C016,SKU-100,5,12.50,,shipped,reza.karimi16@example.com,deliver after 5pm
+ORD-1070,05/12/2026,C029,SKU-400,5,189.00,10,Shipped,ali.ahmadi29@example.com,
+ORD-1071,2026-12-04,C014,SKU-600,1,38.50,10,pending,omid.rahimi14@example.com,
+ORD-1072,2026-12-12,C027,SKU-400,2,189.00,15,shipped,omid.ebrahimi27@example.com,TEST ORDER
+ORD-1073,04/12/2026,C005,SKU-600,1,38.50,,cancelled,reza.ahmadi5@example.com,
+ORD-1074,2026-12-14,C010,SKU-300,1,23.90,10,paid,zahra.karimi10@example.com,
+ORD-1075,2026-12-08,C029,SKU-100,3,12.50,10,PAID ,ali.ahmadi29@example.com,TEST ORDER
+ORD-1076,2026-12-01,C006,SKU-500,2,31.00,,pending,leila.ebrahimi6@example.com,
+ORD-1077,2026-12-01,C018,SKU-500,5,31.00,5,cancelled,hossein.rahimi18@example.com,
+ORD-1078,11/12/2026,C038,SKU-400,5,189.00,5,shipped,maryam.ahmadi38@example.com,
+ORD-1079,2026-12-07,C011,SKU-300,3,23.90,10,shipped,,
+ORD-1080,2026-12-06,C021,SKU-300,1,23.90,,cancelled,leila.rahimi21@example.com,TEST ORDER
+ORD-1081,2026-12-04,C027,SKU-100,2,12.50,5,PAID ,omid.ebrahimi27@example.com,
+ORD-1082,03/12/2026,C018,SKU-500,1,31.00,,shipped,hossein.rahimi18@example.com,
+ORD-1083,2026-12-09,C011,SKU-300,1,23.90,,Shipped,omid.moradi11@example.com,
+ORD-1084,12/12/2026,C010,SKU-400,1,189.00,5,Shipped,zahra.karimi10@example.com,
+ORD-1085,03/12/2026,C030,SKU-500,2,31.00,,Paid,maryam.ebrahimi30@example.com,
+ORD-1086,13/12/2026,C027,SKU-300,2,23.90,,PAID ,omid.ebrahimi27@example.com,TEST ORDER
+ORD-1087,2026-12-09,C010,SKU-400,2,189.00,5,PAID ,zahra.karimi10@example.com,  gift wrap  
+ORD-1088,2026-12-04,C013,SKU-600,2,38.50,,shipped,leila.moradi13@example.com,TEST ORDER
+ORD-1089,2026-12-11,C025,SKU-400,5,189.00,,cancelled,zahra.rostami25@example.com,  gift wrap  
+ORD-1090,2026-12-02,C007,SKU-400,2,189.00,15,shipped,omid.moradi7@example.com,
+ORD-1091,2026-12-06,C031 ,SKU-300,2,23.90,,pending,zahra.ebrahimi31@example.com,deliver after 5pm
+ORD-1092,12/12/2026,C021 ,SKU-600,5,38.50,,shipped,leila.rahimi21@example.com,
+ORD-1093,02/12/2026,C015,SKU-600,2,38.50,,paid,sara.rahimi15@example.com,
+ORD-1094,2026-12-06,C002,SKU-100,5,12.50,,paid,reza.rahimi2@example.com,deliver after 5pm
+ORD-1095,2026-12-13,C037,SKU-600,1,38.50,5,Paid,niloofar.rahimi37@example.com,
+ORD-1096,2026-12-03,C032,SKU-500,1,31.00,15,shipped,,TEST ORDER
+ORD-1097,2026-12-09,C019,SKU-600,1,38.50,10,paid,ali.hosseini19@example.com,deliver after 5pm
+ORD-1098,14/12/2026,C017,SKU-400,1,189.00,,Paid,amir.jafari17@example.com,  gift wrap  
+ORD-1099,12/12/2026,C037,SKU-300,1,23.90,,paid,,
+ORD-1100,08/12/2026,C039,SKU-600,5,38.50,,PAID ,amir.ahmadi39@example.com,
+ORD-1101,11/12/2026,C040,SKU-300,5,23.90,,pending,niloofar.rahimi40@example.com,
+ORD-1102,01/12/2026,C020 ,SKU-400,2,189.00,,PAID ,maryam.rostami20@example.com,deliver after 5pm
+ORD-1103,03/12/2026,C012,SKU-200,5,49.00,10,Shipped,leila.karimi12@example.com,
+ORD-1104,13/12/2026,C017,SKU-400,1,189.00,5,pending,amir.jafari17@example.com,
+ORD-1105,12/12/2026,C015,SKU-600,3,38.50,,shipped,sara.rahimi15@example.com,deliver after 5pm
+ORD-1106,2026-12-09,C001,SKU-300,1,23.90,,shipped,ali.ahmadi1@example.com,  gift wrap  
+ORD-1107,2026-12-04,C007,SKU-600,2,38.50,,paid,omid.moradi7@example.com,
+ORD-1108,2026-12-14,C005,SKU-600,2,38.50,,pending,,
+ORD-1109,02/12/2026,C020,SKU-400,1,189.00,5,Paid,maryam.rostami20@example.com,deliver after 5pm
+ORD-1110,2026-12-12,C038,SKU-600,1,38.50,10,shipped,maryam.ahmadi38@example.com,
+ORD-1111,2026-12-06,C003,SKU-600,1,38.50,,shipped,leila.karimi3@example.com,  gift wrap  
+ORD-1112,2026-12-06,C035,SKU-600,1,38.50,5,shipped,amir.ahmadi35@example.com,
+ORD-1113,2026-12-01,C039,SKU-100,5,12.50,10,PAID ,amir.ahmadi39@example.com,
+ORD-1114,2026-12-14,C038,SKU-200,5,49.00,10,Paid,,
+ORD-1115,2026-12-05,C009,SKU-500,5,31.00,,Paid,,
+ORD-1116,2026-12-01,C038,SKU-300,1,23.90,10,PAID ,maryam.ahmadi38@example.com,
+ORD-1117,2026-12-13,C031,SKU-400,1,189.00,,Shipped,zahra.ebrahimi31@example.com,
+ORD-1118,2026-12-08,C034,SKU-300,3,23.90,5,paid,ali.moradi34@example.com,
+ORD-1119,2026-12-08,C032,SKU-600,1,38.50,,paid,leila.moradi32@example.com,  gift wrap  
+ORD-1120,2026-12-09,C025,SKU-500,1,31.00,15,shipped,zahra.rostami25@example.com,
+ORD-1121,04/12/2026,C028,SKU-400,2,189.00,15,PAID ,hossein.rahimi28@example.com,deliver after 5pm
+ORD-1122,2026-12-05,C021,SKU-600,1,38.50,,Paid,leila.rahimi21@example.com,
+ORD-1123,12/12/2026,C028,SKU-100,3,12.50,10,PAID ,hossein.rahimi28@example.com,  gift wrap  
+ORD-1124,06/12/2026,C008,SKU-400,5,189.00,15,pending,zahra.jafari8@example.com,
+ORD-1125,2026-12-06,C039,SKU-300,1,23.90,5,Shipped,amir.ahmadi39@example.com,
+ORD-1126,2026-12-06,C023,SKU-500,1,31.00,5,cancelled,zahra.moradi23@example.com,
+ORD-1127,2026-12-14,C039,SKU-600,3,38.50,,PAID ,amir.ahmadi39@example.com,  gift wrap  
+ORD-1128,2026-12-14,C001 ,SKU-200,1,49.00,15,Shipped,ali.ahmadi1@example.com,
+ORD-1129,2026-12-09,C006,SKU-600,1,38.50,,shipped,leila.ebrahimi6@example.com,  gift wrap  
+ORD-1130,2026-12-02,C037,SKU-500,1,31.00,15,Paid,niloofar.rahimi37@example.com,TEST ORDER
+ORD-1131,2026-12-10,C028,SKU-400,2,189.00,,shipped,hossein.rahimi28@example.com,
+ORD-1132,2026-12-11,C019,SKU-600,2,38.50,,shipped,ali.hosseini19@example.com,
+ORD-1133,2026-12-05,C001,SKU-200,1,49.00,,cancelled,ali.ahmadi1@example.com,TEST ORDER
+ORD-1134,03/12/2026,C028,SKU-200,2,49.00,15,Shipped,hossein.rahimi28@example.com,
+ORD-1135,2026-12-01,C026 ,SKU-600,2,38.50,,paid,maryam.rahimi26@example.com,deliver after 5pm
+ORD-1136,02/12/2026,C027,SKU-300,2,23.90,10,paid,omid.ebrahimi27@example.com,  gift wrap  
+ORD-1137,2026-12-14,C006,SKU-400,1,189.00,,Paid,leila.ebrahimi6@example.com,
+ORD-1138,2026-12-06,C022,SKU-200,5,49.00,10,Paid,sara.rahimi22@example.com,  gift wrap  
+ORD-1139,2026-12-14,C023,SKU-600,3,38.50,,cancelled,zahra.moradi23@example.com,
+ORD-1140,2026-12-13,C005,SKU-200,3,49.00,10,shipped,reza.ahmadi5@example.com,  gift wrap  
+ORD-1141,2026-12-08,C021,SKU-200,1,49.00,,shipped,leila.rahimi21@example.com,  gift wrap  
+ORD-1142,2026-12-05,C033,SKU-100,2,12.50,,shipped,ali.moradi33@example.com,
+ORD-1143,2026-12-09,C040,SKU-500,2,31.00,15,shipped,niloofar.rahimi40@example.com,TEST ORDER
+ORD-1144,2026-12-04,C037,SKU-600,1,38.50,,Shipped,niloofar.rahimi37@example.com,  gift wrap  
+ORD-1145,2026-12-11,C006,SKU-500,1,31.00,5,paid,leila.ebrahimi6@example.com,
+ORD-1146,05/12/2026,C024,SKU-300,2,23.90,,shipped,omid.jafari24@example.com,  gift wrap  
+ORD-1147,2026-12-02,C005,SKU-300,2,23.90,15,pending,reza.ahmadi5@example.com,
+ORD-1148,10/12/2026,C022,SKU-100,3,12.50,15,Paid,sara.rahimi22@example.com,deliver after 5pm
+ORD-1149,2026-12-12,C009,SKU-500,1,31.00,,PAID ,reza.jafari9@example.com,
+ORD-1150,2026-12-06,C028,SKU-500,1,31.00,,PAID ,hossein.rahimi28@example.com,TEST ORDER
+ORD-1151,2026-12-03,C013,SKU-200,1,49.00,10,paid,leila.moradi13@example.com,
+ORD-1152,2026-12-03,C022,SKU-500,2,31.00,15,shipped,sara.rahimi22@example.com,
+ORD-1153,07/12/2026,C029,SKU-100,1,12.50,10,pending,ali.ahmadi29@example.com,TEST ORDER
+ORD-1154,04/12/2026,C015,SKU-500,1,31.00,,cancelled,sara.rahimi15@example.com,TEST ORDER
+ORD-1155,2026-12-13,C030,SKU-300,2,23.90,,Shipped,maryam.ebrahimi30@example.com,
+ORD-1156,2026-12-11,C017,SKU-100,2,12.50,15,cancelled,amir.jafari17@example.com,
+ORD-1157,2026-12-13,C019,SKU-100,1,12.50,5,PAID ,ali.hosseini19@example.com,
+ORD-1158,2026-12-01,C029,SKU-300,2,23.90,5,paid,ali.ahmadi29@example.com,  gift wrap  
+ORD-1159,06/12/2026,C015,SKU-100,1,12.50,,cancelled,sara.rahimi15@example.com,
+ORD-1160,14/12/2026,C031,SKU-600,1,38.50,,cancelled,zahra.ebrahimi31@example.com,
+ORD-1161,14/12/2026,C017,SKU-200,1,49.00,5,Shipped,amir.jafari17@example.com,
+ORD-1162,2026-12-02,C016,SKU-300,1,23.90,5,Paid,reza.karimi16@example.com,TEST ORDER
+ORD-1163,2026-12-01,C039,SKU-500,3,31.00,,Shipped,amir.ahmadi39@example.com,  gift wrap  
+ORD-1164,2026-12-07,C016,SKU-500,1,31.00,,pending,reza.karimi16@example.com,
+ORD-1165,01/12/2026,C025,SKU-400,3,189.00,,shipped,zahra.rostami25@example.com,
+ORD-1166,2026-12-12,C023,SKU-200,3,49.00,,pending,zahra.moradi23@example.com,  gift wrap  
+ORD-1167,14/12/2026,C035,SKU-300,3,23.90,15,Paid,amir.ahmadi35@example.com,
+ORD-1168,2026-12-12,C009,SKU-100,5,12.50,,shipped,reza.jafari9@example.com,  gift wrap  
+ORD-1169,2026-12-07,C020 ,SKU-500,5,31.00,15,Shipped,maryam.rostami20@example.com,  gift wrap  
+ORD-1170,06/12/2026,C004,SKU-600,1,38.50,5,paid,sara.ahmadi4@example.com,deliver after 5pm
+ORD-1171,2026-12-08,C022,SKU-200,3,49.00,,shipped,sara.rahimi22@example.com,deliver after 5pm
+ORD-1172,2026-12-10,C006,SKU-400,5,189.00,,Paid,leila.ebrahimi6@example.com,
+ORD-1173,2026-12-10,C020,SKU-400,3,189.00,5,shipped,,  gift wrap  
+ORD-1174,05/12/2026,C040 ,SKU-400,3,189.00,15,cancelled,niloofar.rahimi40@example.com,
+ORD-1175,14/12/2026,C002 ,SKU-200,2,49.00,,pending,reza.rahimi2@example.com,  gift wrap  
+ORD-1176,2026-12-10,C024,SKU-400,1,189.00,,Shipped,omid.jafari24@example.com,
+ORD-1177,2026-12-09,C037,SKU-200,1,49.00,,shipped,,
+ORD-1178,2026-12-07,C032,SKU-500,2,31.00,5,paid,leila.moradi32@example.com,
+ORD-1179,2026-12-02,C032,SKU-200,1,49.00,15,cancelled,leila.moradi32@example.com,
+ORD-1180,2026-12-06,C021,SKU-600,3,38.50,,paid,leila.rahimi21@example.com,
+ORD-1008,2026-12-04,C022,SKU-100,1,12.50,,shipped,sara.rahimi22@example.com,
+ORD-1016,2026-12-07,C016,SKU-300,4,23.90,,pending,,
+,,,,,,,,,

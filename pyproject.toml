@@ -1,0 +1,54 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowbridge"
+version = "1.0.0"
+description = "A config-driven data pipeline bot: read from any source, transform, write to many targets, and report the results."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Mohammad Reza" }]
+keywords = ["etl", "data-pipeline", "automation", "bot", "yaml", "telegram"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Database",
+  "Topic :: Utilities",
+]
+dependencies = [
+  "PyYAML>=6.0",
+  "pydantic>=2.5",
+  "requests>=2.31",
+  "Jinja2>=3.1",
+  "SQLAlchemy>=2.0",
+  "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+gsheets = ["gspread>=6.0"]
+postgres = ["psycopg[binary]>=3.1"]
+mysql = ["PyMySQL>=1.1"]
+dev = ["pytest>=8", "pytest-cov>=5", "ruff>=0.5"]
+
+[project.scripts]
+flowbridge = "flowbridge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+flowbridge = ["reporting/templates/*.j2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM"]

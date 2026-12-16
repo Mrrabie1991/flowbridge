@@ -1,0 +1,39 @@
+# Example: pull users from a public REST API and publish them to Google Sheets
+# every hour. Needs `pip install "flowbridge[gsheets]"` and a service account
+# (see README, "Google Sheets").
+name: api-users-to-sheet
+description: Sync the user directory from the API into the team's spreadsheet.
+
+source:
+  type: rest_api
+  url: https://jsonplaceholder.typicode.com/users
+  timeout: 15
+  retries: 3
+  # auth: {type: bearer, token: "${API_TOKEN}"}
+  # pagination: {type: page, page_param: page, start: 1}
+
+transforms:
+  - select: [id, name, username, email, phone, website]
+  - validate:
+      email: {required: true, email: true}
+  - sort: [name]
+
+sinks:
+  - type: google_sheets
+    spreadsheet: ${SHEET_ID}
+    worksheet: users
+    credentials: ${GOOGLE_APPLICATION_CREDENTIALS:-service-account.json}
+    mode: replace
+  - type: csv
+    path: output/users_backup.csv
+
+report:
+  output_dir: output/reports
+  notify_on: issues
+  notify:
+    - type: telegram
+      bot_token: ${TELEGRAM_BOT_TOKEN:-}
+      chat_id: ${TELEGRAM_CHAT_ID:-}
+
+schedule:
+  every: 1h

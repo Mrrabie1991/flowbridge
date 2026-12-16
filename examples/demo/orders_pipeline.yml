@@ -1,0 +1,101 @@
+# Demo: a shop's daily order export (messy CSV) + customer list (Excel)
+#   -> cleaned, validated, enriched orders in SQLite (upsert) and a clean CSV
+#   -> HTML report, rejected rows file, optional Telegram message.
+name: shop-orders-sync
+description: >
+  Clean the daily order export, enrich it with customer data and load it into
+  the reporting database. Bad rows are set aside with a reason instead of
+  stopping the run.
+
+source:
+  type: csv
+  path: data/orders_export.csv
+
+lookups:
+  customers:
+    type: excel
+    path: data/customers.xlsx
+    sheet: customers
+
+transforms:
+  - strip: true
+
+  - rename:
+      Order ID: order_id
+      Order Date: order_date
+      Customer ID: customer_id
+      SKU: sku
+      Qty: quantity
+      Unit Price: unit_price
+      Discount %: discount_pct
+      Status: status
+      Contact Email: email
+      Note: note
+
+  - name: drop test orders
+    filter: "not contains(note, 'test order')"
+
+  - map_values:
+      status: {paid: paid, shipped: shipped, pending: pending, cancelled: cancelled}
+
+  - cast:
+      order_date: date
+      quantity: int
+      unit_price: float:2
+      discount_pct: float
+
+  - defaults:
+      discount_pct: 0.0
+
+  - validate:
+      order_id: {required: true, regex: '^ORD-\d+$'}
+      quantity: {required: true, min: 1, max: 100}
+      unit_price: {required: true, min: 0.01}
+      email: {email: true}
+      status: {in: [paid, shipped, pending, cancelled]}
+
+  - name: keep latest version of each order
+    dedupe: {keys: [order_id], keep: last}
+
+  - join:
+      with: customers
+      on: {customer_id: Customer ID}
+      fields: [Full Name, City, Segment]
+      how: inner
+
+  - rename: {Full Name: customer_name, City: city, Segment: segment}
+
+  - compute:
+      gross: round(quantity * unit_price, 2)
+      discount: round(quantity * unit_price * discount_pct / 100, 2)
+      net: round(gross - discount, 2)
+      is_revenue: status in ['paid', 'shipped']
+
+  - sort: [order_date, order_id]
+
+sinks:
+  - name: reporting-db
+    type: sql
+    url: sqlite:///output/shop.db
+    table: orders
+    mode: upsert
+    key: order_id
+
+  - name: accounting-csv
+    type: csv
+    path: output/orders_clean.csv
+
+report:
+  output_dir: output/reports
+  keep_last: 20
+  notify_on: always
+  notify:
+    # Set these in examples/demo/.env (see .env.example) to get the report on Telegram.
+    - type: telegram
+      bot_token: ${TELEGRAM_BOT_TOKEN:-}
+      chat_id: ${TELEGRAM_CHAT_ID:-}
+
+schedule:
+  at: ["08:00", "20:00"]
+  weekdays: [sat, sun, mon, tue, wed, thu]
+  timezone: Asia/Tehran

@@ -1,0 +1,24 @@
+# Runs the demo pipeline on its schedule (08:00 and 20:00 Tehran time).
+#   docker compose up -d        # start the scheduler in the background
+#   docker compose run --rm once  # run the pipeline once right now
+services:
+  scheduler:
+    build: .
+    image: flowbridge:latest
+    command: ["--log-file", "output/logs/flowbridge.log", "schedule", "orders_pipeline.yml", "--now"]
+    volumes:
+      - ./examples/demo:/pipelines
+    env_file:
+      - path: ./examples/demo/.env
+        required: false
+    restart: unless-stopped
+
+  once:
+    image: flowbridge:latest
+    profiles: ["manual"]
+    command: ["run", "orders_pipeline.yml"]
+    volumes:
+      - ./examples/demo:/pipelines
+    env_file:
+      - path: ./examples/demo/.env
+        required: false

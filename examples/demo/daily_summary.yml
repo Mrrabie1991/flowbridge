@@ -1,0 +1,35 @@
+# Demo part 2: read from the database the first pipeline filled,
+# aggregate, and publish a management summary to Excel and JSON.
+name: daily-sales-summary
+description: Revenue per day and city from the reporting database.
+
+source:
+  type: sql
+  url: sqlite:///output/shop.db
+  query: >
+    SELECT order_date, city, segment, net, quantity
+    FROM orders
+    WHERE is_revenue = 1
+
+transforms:
+  - aggregate:
+      group_by: [order_date, city]
+      metrics:
+        orders: count()
+        units: sum(quantity)
+        revenue: sum(net)
+        avg_order: avg(net)
+  - compute:
+      revenue: round(revenue, 2)
+      avg_order: round(avg_order, 2)
+  - sort: [order_date, -revenue]
+
+sinks:
+  - type: excel
+    path: output/daily_summary.xlsx
+    sheet: summary
+  - type: json
+    path: output/daily_summary.json
+
+report:
+  output_dir: output/reports

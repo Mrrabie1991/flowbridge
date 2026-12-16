@@ -1,0 +1,37 @@
+# Example: read new leads from a Google Sheet, clean them and POST them to a
+# CRM's REST API in batches of 50; also keep an audit copy in PostgreSQL.
+name: leads-sheet-to-crm
+source:
+  type: google_sheets
+  spreadsheet: ${LEADS_SHEET_ID}
+  worksheet: Form Responses 1
+
+transforms:
+  - strip: true
+  - rename: {Timestamp: submitted_at, Full name: name, Email address: email, Phone: phone}
+  - cast: {submitted_at: datetime:%m/%d/%Y %H:%M:%S}
+  - validate:
+      email: {required: true, email: true}
+      phone: {regex: '^\+?[0-9 ]{8,15}$'}
+  - dedupe: {keys: [email], keep: last}
+  - compute:
+      source: "'google-form'"
+
+sinks:
+  - type: rest_api
+    url: https://crm.example.com/api/v1/leads/bulk
+    method: POST
+    batch_size: 50
+    wrap_key: leads
+    auth: {type: header, name: X-API-Key, value: "${CRM_API_KEY}"}
+  - type: sql
+    url: ${DATABASE_URL:-sqlite:///output/leads.db}
+    table: leads_audit
+    mode: upsert
+    key: email
+
+report:
+  notify_on: issues
+  notify:
+    - type: webhook          # Slack / Mattermost incoming webhook
+      url: ${SLACK_WEBHOOK_URL}
