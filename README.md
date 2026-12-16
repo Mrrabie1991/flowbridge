@@ -206,7 +206,7 @@ schedule:
 
 ```bash
 docker build -t flowbridge .
-docker run --rm -v "$PWD/examples/demo:/pipelines" flowbridge run orders_pipeline.yml
+docker run --rm --user "$(id -u):$(id -g)" -v "$PWD/examples/demo:/pipelines" flowbridge run orders_pipeline.yml
 docker compose up -d          # scheduler for the demo, restarts automatically
 ```
 

@@ -28,4 +28,4 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: docker build -t flowbridge:ci .
-      - run: docker run --rm -v "$PWD/examples/demo:/pipelines" flowbridge:ci run orders_pipeline.yml --dry-run
+      - run: docker run --rm --user "$(id -u):$(id -g)" -v "$PWD/examples/demo:/pipelines" flowbridge:ci run orders_pipeline.yml --dry-run
